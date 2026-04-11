@@ -1,0 +1,469 @@
+{
+  "full_transcript": "You know, a VC takes no more than 3 minutes 44 seconds to go to your pitch deck. Which is why if you want to make an impression you have to follow the 10-20-30 rule. Your deck should have no more than 10 slights. It should take no more than 20 minutes to present in person and the font size cannot be less than 30 points. Go share it with someone who may need it.",
+  "word_count": 77,
+  "word_segments": [
+    {
+      "word": " You",
+      "start": 1.24,
+      "end": 1.72,
+      "score": 0.676
+    },
+    {
+      "word": " know,",
+      "start": 1.72,
+      "end": 1.88,
+      "score": 0.9828
+    },
+    {
+      "word": " a",
+      "start": 2.06,
+      "end": 2.06,
+      "score": 0.8625
+    },
+    {
+      "word": " VC",
+      "start": 2.06,
+      "end": 2.34,
+      "score": 0.8581
+    },
+    {
+      "word": " takes",
+      "start": 2.34,
+      "end": 2.7,
+      "score": 0.9418
+    },
+    {
+      "word": " no",
+      "start": 2.7,
+      "end": 2.9,
+      "score": 0.1927
+    },
+    {
+      "word": " more",
+      "start": 2.9,
+      "end": 3.1,
+      "score": 0.9676
+    },
+    {
+      "word": " than",
+      "start": 3.1,
+      "end": 3.28,
+      "score": 0.9892
+    },
+    {
+      "word": " 3",
+      "start": 3.28,
+      "end": 3.52,
+      "score": 0.9399
+    },
+    {
+      "word": " minutes",
+      "start": 3.52,
+      "end": 3.78,
+      "score": 0.6293
+    },
+    {
+      "word": " 44",
+      "start": 3.78,
+      "end": 4.4,
+      "score": 0.8754
+    },
+    {
+      "word": " seconds",
+      "start": 4.4,
+      "end": 4.92,
+      "score": 0.9427
+    },
+    {
+      "word": " to",
+      "start": 4.92,
+      "end": 5.2,
+      "score": 0.9795
+    },
+    {
+      "word": " go",
+      "start": 5.2,
+      "end": 5.36,
+      "score": 0.9839
+    },
+    {
+      "word": " to",
+      "start": 5.36,
+      "end": 5.52,
+      "score": 0.9122
+    },
+    {
+      "word": " your",
+      "start": 5.52,
+      "end": 5.76,
+      "score": 0.9511
+    },
+    {
+      "word": " pitch",
+      "start": 5.76,
+      "end": 5.9,
+      "score": 0.8339
+    },
+    {
+      "word": " deck.",
+      "start": 5.9,
+      "end": 6.18,
+      "score": 0.975
+    },
+    {
+      "word": " Which",
+      "start": 6.84,
+      "end": 7.0,
+      "score": 0.9381
+    },
+    {
+      "word": " is",
+      "start": 7.0,
+      "end": 7.1,
+      "score": 0.991
+    },
+    {
+      "word": " why",
+      "start": 7.1,
+      "end": 7.28,
+      "score": 0.9982
+    },
+    {
+      "word": " if",
+      "start": 7.28,
+      "end": 7.4,
+      "score": 0.8212
+    },
+    {
+      "word": " you",
+      "start": 7.4,
+      "end": 7.48,
+      "score": 0.9958
+    },
+    {
+      "word": " want",
+      "start": 7.48,
+      "end": 7.62,
+      "score": 0.9857
+    },
+    {
+      "word": " to",
+      "start": 7.62,
+      "end": 7.7,
+      "score": 0.985
+    },
+    {
+      "word": " make",
+      "start": 7.7,
+      "end": 7.86,
+      "score": 0.9961
+    },
+    {
+      "word": " an",
+      "start": 7.86,
+      "end": 7.98,
+      "score": 0.9804
+    },
+    {
+      "word": " impression",
+      "start": 7.98,
+      "end": 8.3,
+      "score": 0.9991
+    },
+    {
+      "word": " you",
+      "start": 8.3,
+      "end": 8.56,
+      "score": 0.5897
+    },
+    {
+      "word": " have",
+      "start": 8.56,
+      "end": 8.7,
+      "score": 0.9841
+    },
+    {
+      "word": " to",
+      "start": 8.7,
+      "end": 8.82,
+      "score": 0.9949
+    },
+    {
+      "word": " follow",
+      "start": 8.82,
+      "end": 9.08,
+      "score": 0.9953
+    },
+    {
+      "word": " the",
+      "start": 9.08,
+      "end": 9.26,
+      "score": 0.596
+    },
+    {
+      "word": " 10",
+      "start": 9.26,
+      "end": 9.56,
+      "score": 0.9744
+    },
+    {
+      "word": "-20",
+      "start": 9.56,
+      "end": 10.1,
+      "score": 0.8039
+    },
+    {
+      "word": "-30",
+      "start": 10.1,
+      "end": 10.54,
+      "score": 0.9856
+    },
+    {
+      "word": " rule.",
+      "start": 10.54,
+      "end": 10.84,
+      "score": 0.8844
+    },
+    {
+      "word": " Your",
+      "start": 11.48,
+      "end": 11.88,
+      "score": 0.9788
+    },
+    {
+      "word": " deck",
+      "start": 11.88,
+      "end": 12.08,
+      "score": 0.9324
+    },
+    {
+      "word": " should",
+      "start": 12.08,
+      "end": 12.3,
+      "score": 0.9947
+    },
+    {
+      "word": " have",
+      "start": 12.3,
+      "end": 12.5,
+      "score": 0.9866
+    },
+    {
+      "word": " no",
+      "start": 12.5,
+      "end": 12.76,
+      "score": 0.9846
+    },
+    {
+      "word": " more",
+      "start": 12.76,
+      "end": 13.0,
+      "score": 0.9984
+    },
+    {
+      "word": " than",
+      "start": 13.0,
+      "end": 13.22,
+      "score": 0.9798
+    },
+    {
+      "word": " 10",
+      "start": 13.22,
+      "end": 13.48,
+      "score": 0.9869
+    },
+    {
+      "word": " slights.",
+      "start": 13.48,
+      "end": 13.86,
+      "score": 0.6601
+    },
+    {
+      "word": " It",
+      "start": 14.44,
+      "end": 14.56,
+      "score": 0.9857
+    },
+    {
+      "word": " should",
+      "start": 14.56,
+      "end": 14.68,
+      "score": 0.9885
+    },
+    {
+      "word": " take",
+      "start": 14.68,
+      "end": 14.84,
+      "score": 0.968
+    },
+    {
+      "word": " no",
+      "start": 14.84,
+      "end": 15.02,
+      "score": 0.9691
+    },
+    {
+      "word": " more",
+      "start": 15.02,
+      "end": 15.22,
+      "score": 0.9975
+    },
+    {
+      "word": " than",
+      "start": 15.22,
+      "end": 15.4,
+      "score": 0.9935
+    },
+    {
+      "word": " 20",
+      "start": 15.4,
+      "end": 15.88,
+      "score": 0.9969
+    },
+    {
+      "word": " minutes",
+      "start": 15.88,
+      "end": 16.2,
+      "score": 0.9379
+    },
+    {
+      "word": " to",
+      "start": 16.2,
+      "end": 16.4,
+      "score": 0.9899
+    },
+    {
+      "word": " present",
+      "start": 16.4,
+      "end": 16.72,
+      "score": 0.9884
+    },
+    {
+      "word": " in",
+      "start": 16.72,
+      "end": 16.98,
+      "score": 0.9874
+    },
+    {
+      "word": " person",
+      "start": 16.98,
+      "end": 17.26,
+      "score": 0.9855
+    },
+    {
+      "word": " and",
+      "start": 17.26,
+      "end": 17.98,
+      "score": 0.7692
+    },
+    {
+      "word": " the",
+      "start": 17.98,
+      "end": 18.14,
+      "score": 0.9706
+    },
+    {
+      "word": " font",
+      "start": 18.14,
+      "end": 18.42,
+      "score": 0.9982
+    },
+    {
+      "word": " size",
+      "start": 18.42,
+      "end": 18.74,
+      "score": 0.9972
+    },
+    {
+      "word": " cannot",
+      "start": 18.74,
+      "end": 19.22,
+      "score": 0.7154
+    },
+    {
+      "word": " be",
+      "start": 19.22,
+      "end": 19.68,
+      "score": 0.9933
+    },
+    {
+      "word": " less",
+      "start": 19.68,
+      "end": 20.02,
+      "score": 0.9791
+    },
+    {
+      "word": " than",
+      "start": 20.02,
+      "end": 20.32,
+      "score": 0.9912
+    },
+    {
+      "word": " 30",
+      "start": 20.32,
+      "end": 20.68,
+      "score": 0.9919
+    },
+    {
+      "word": " points.",
+      "start": 20.68,
+      "end": 21.2,
+      "score": 0.979
+    },
+    {
+      "word": " Go",
+      "start": 21.8,
+      "end": 21.96,
+      "score": 0.9821
+    },
+    {
+      "word": " share",
+      "start": 21.96,
+      "end": 22.18,
+      "score": 0.9784
+    },
+    {
+      "word": " it",
+      "start": 22.18,
+      "end": 22.38,
+      "score": 0.9749
+    },
+    {
+      "word": " with",
+      "start": 22.38,
+      "end": 22.58,
+      "score": 0.9827
+    },
+    {
+      "word": " someone",
+      "start": 22.58,
+      "end": 22.86,
+      "score": 0.9375
+    },
+    {
+      "word": " who",
+      "start": 22.86,
+      "end": 23.02,
+      "score": 0.9162
+    },
+    {
+      "word": " may",
+      "start": 23.02,
+      "end": 23.08,
+      "score": 0.9933
+    },
+    {
+      "word": " need",
+      "start": 23.08,
+      "end": 23.26,
+      "score": 0.9924
+    },
+    {
+      "word": " it.",
+      "start": 23.26,
+      "end": 23.46,
+      "score": 0.9941
+    }
+  ],
+  "duration": 23.94
+}

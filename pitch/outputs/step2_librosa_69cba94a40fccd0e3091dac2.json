@@ -1,0 +1,36 @@
+{
+  "windows_features": [
+    {
+      "window_id": 0,
+      "start": 1.6,
+      "end": 23.5,
+      "duration": 21.9,
+      "rms_mean": 0.06549727916717529,
+      "rms_std": 0.05676935240626335,
+      "f0_mean": 175.7422159845035,
+      "f0_std": 50.77590092334494,
+      "spectral_centroid_mean": 1789.655970141473,
+      "zcr_mean": 0.17951072080291972,
+      "rms_mean_z": 0.0,
+      "rms_std_z": 0.0,
+      "f0_mean_z": 0.0,
+      "f0_std_z": 0.0,
+      "spectral_centroid_mean_z": 0.0,
+      "zcr_mean_z": 0.0
+    }
+  ],
+  "speaker_baseline": {
+    "rms_mean_mean": 0.06549727916717529,
+    "rms_mean_std": 0.0,
+    "rms_std_mean": 0.05676935240626335,
+    "rms_std_std": 0.0,
+    "f0_mean_mean": 175.7422159845035,
+    "f0_mean_std": 0.0,
+    "f0_std_mean": 50.77590092334494,
+    "f0_std_std": 0.0,
+    "spectral_centroid_mean_mean": 1789.655970141473,
+    "spectral_centroid_mean_std": 0.0,
+    "zcr_mean_mean": 0.17951072080291972,
+    "zcr_mean_std": 0.0
+  }
+}

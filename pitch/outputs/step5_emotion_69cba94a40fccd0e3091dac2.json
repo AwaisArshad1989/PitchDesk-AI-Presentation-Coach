@@ -1,0 +1,145 @@
+{
+  "segment_emotions": [
+    {
+      "segment_id": 0,
+      "start": 1.6,
+      "end": 6.3,
+      "duration": 4.7,
+      "dominant_emotion": "ang",
+      "probabilities": {
+        "hap": 0.0002,
+        "neu": 0.0022,
+        "sad": 0.0,
+        "ang": 0.9976
+      },
+      "valence": "negative",
+      "arousal": "high",
+      "coaching_interpretation": "High energy delivery - may read as assertive. Consider varying pace and pitch for warmth.",
+      "anger_override": true,
+      "anger_note": "High-confidence anger detected - likely fast/assertive speech misclassified. Second highest emotion too weak to substitute. Interpret with caution."
+    },
+    {
+      "segment_id": 1,
+      "start": 6.8,
+      "end": 11.2,
+      "duration": 4.4,
+      "dominant_emotion": "ang",
+      "probabilities": {
+        "hap": 0.0018,
+        "neu": 0.0474,
+        "sad": 0.0003,
+        "ang": 0.9504
+      },
+      "valence": "negative",
+      "arousal": "high",
+      "coaching_interpretation": "High energy delivery - may read as assertive. Consider varying pace and pitch for warmth.",
+      "anger_override": true,
+      "anger_note": "High-confidence anger detected - likely fast/assertive speech misclassified. Second highest emotion too weak to substitute. Interpret with caution."
+    },
+    {
+      "segment_id": 2,
+      "start": 11.7,
+      "end": 14.1,
+      "duration": 2.4,
+      "dominant_emotion": "ang",
+      "probabilities": {
+        "hap": 0.0003,
+        "neu": 0.0002,
+        "sad": 0.0,
+        "ang": 0.9996
+      },
+      "valence": "negative",
+      "arousal": "high",
+      "coaching_interpretation": "High energy delivery - may read as assertive. Consider varying pace and pitch for warmth.",
+      "anger_override": true,
+      "anger_note": "High-confidence anger detected - likely fast/assertive speech misclassified. Second highest emotion too weak to substitute. Interpret with caution."
+    },
+    {
+      "segment_id": 3,
+      "start": 14.4,
+      "end": 17.5,
+      "duration": 3.1,
+      "dominant_emotion": "neu",
+      "probabilities": {
+        "hap": 0.0004,
+        "neu": 0.1028,
+        "sad": 0.0003,
+        "ang": 0.8965
+      },
+      "valence": "neutral",
+      "arousal": "low",
+      "coaching_interpretation": "High energy delivery - may read as assertive. Consider varying pace and pitch for warmth.",
+      "anger_override": true,
+      "anger_note": "High-confidence anger suppressed - likely fast/assertive speech misclassified. Using second highest emotion."
+    },
+    {
+      "segment_id": 4,
+      "start": 17.9,
+      "end": 21.5,
+      "duration": 3.6,
+      "dominant_emotion": "ang",
+      "probabilities": {
+        "hap": 0.0001,
+        "neu": 0.0072,
+        "sad": 0.0,
+        "ang": 0.9927
+      },
+      "valence": "negative",
+      "arousal": "high",
+      "coaching_interpretation": "High energy delivery - may read as assertive. Consider varying pace and pitch for warmth.",
+      "anger_override": true,
+      "anger_note": "High-confidence anger detected - likely fast/assertive speech misclassified. Second highest emotion too weak to substitute. Interpret with caution."
+    },
+    {
+      "segment_id": 5,
+      "start": 21.8,
+      "end": 23.5,
+      "duration": 1.7,
+      "dominant_emotion": "ang",
+      "probabilities": {
+        "hap": 0.0008,
+        "neu": 0.0203,
+        "sad": 0.0,
+        "ang": 0.9789
+      },
+      "valence": "negative",
+      "arousal": "high",
+      "coaching_interpretation": "High energy delivery - may read as assertive. Consider varying pace and pitch for warmth.",
+      "anger_override": true,
+      "anger_note": "High-confidence anger detected - likely fast/assertive speech misclassified. Second highest emotion too weak to substitute. Interpret with caution."
+    }
+  ],
+  "window_emotions": [
+    {
+      "window_id": 0,
+      "start": 1.6,
+      "end": 23.5,
+      "dominant_emotion": "ang",
+      "probabilities": {
+        "hap": 0.0006,
+        "neu": 0.03,
+        "sad": 0.0001,
+        "ang": 0.9693
+      },
+      "valence": "negative",
+      "arousal": "high",
+      "coaching_interpretation": "Too aggressive - soften tone",
+      "segments_in_window": 6
+    }
+  ],
+  "overall_dominant_emotion": "ang",
+  "average_probabilities": {
+    "hap": 0.0006,
+    "neu": 0.03,
+    "sad": 0.0001,
+    "ang": 0.9693
+  },
+  "emotion_distribution": {
+    "ang": 5,
+    "neu": 1
+  },
+  "anger_override": true,
+  "anger_note": "High-confidence anger detected - likely fast/assertive speech misclassified. Second highest emotion too weak to substitute. Interpret with caution.",
+  "high_wpm_warning": true,
+  "high_wpm_note": "WPM above 160 detected. wav2vec2-base-superb-er may misclassify fast assertive speech as anger. Emotion results should be interpreted with caution. Consider this a signal of high energy rather than aggression."
+}

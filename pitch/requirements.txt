@@ -1,0 +1,71 @@
+# ============================================================
+# PitchDeck - Audio + CV Pipeline Requirements
+# A Multimodal AI Pitch Coaching System for Startup Founders
+# FAST NUCES | B.Sc. Data Science Final Year Project
+# ============================================================
+# Install with: pip install -r requirements.txt
+# Python 3.10+ required (PyTorch 2.10+ drops Python 3.9)
+# CPU-only | 8GB RAM minimum
+# Last verified: March 2026
+# ============================================================
+# ----------------------------
+# Step 0 — Audio Preprocessing
+# ----------------------------
+librosa==0.11.0              # ✅ Latest stable (Jan 2026) — audio loading, resampling, signal processing
+soundfile==0.12.1            # ✅ Latest stable — audio file I/O (read/write .wav files)
+noisereduce==3.0.3           # ✅ Latest stable — spectral subtraction noise reduction
+numpy==1.26.4                # ✅ Pinned — numpy 2.x breaks librosa/torch compatibility; stay on 1.26.x
+scipy==1.13.1                # ✅ Latest stable compatible with numpy 1.26.x
+# ----------------------------
+# Step 1 — Silero VAD
+# ----------------------------
+torch==2.10.0                # ✅ Latest stable (Jan 2026) — PyTorch CPU; requires Python 3.10+
+torchaudio==2.10.0           # ✅ Must match torch version exactly
+silero-vad==5.1.2            # ✅ Latest stable — voice activity detection
+# ----------------------------
+# Step 2 — Librosa Features
+# (already covered above by librosa==0.11.0)
+# ----------------------------
+# librosa — RMS, F0 (YIN), Spectral Centroid, ZCR per 30-sec window
+# ----------------------------
+# Step 3 — distil-whisper Transcription
+# ----------------------------
+faster-whisper==1.2.1        # ✅ Latest stable — efficient Whisper inference with word-level timestamps
+ctranslate2==4.3.1           # ✅ Latest stable — CTranslate2 backend for faster-whisper (int8 CPU)
+# ----------------------------
+# Step 4A — Regex / NLP Fluency Analysis
+# ----------------------------
+# No extra packages — uses stdlib re, json, collections
+# numpy already listed above
+# ----------------------------
+# Step 4B — Rule-Based Structural Disfluency Detection
+# ----------------------------
+# No extra packages — pure Python on whisper word_segments
+# Detects: word repetitions, phrase repetitions (bigram), false starts,
+# revisions (number correction regex), restarts (clause-dash-subject)
+# Zero RAM | ~2 seconds | no model loading
+# ----------------------------
+# Step 5 — wav2vec2 Emotion Recognition
+# ----------------------------
+transformers==4.51.3         # ✅ Latest stable 4.x (Mar 2026) — HuggingFace wav2vec2 audio-classification
+                             #    NOTE: transformers 5.x is available but still new; 4.51.x is safer for this stack
+accelerate==1.6.0            # ✅ Latest stable — device mapping and model loading utilities
+# ----------------------------
+# Pipeline Utilities
+# ----------------------------
+huggingface-hub==0.30.2      # ✅ Latest stable — model download and caching from HuggingFace Hub
+tqdm==4.67.1                 # ✅ Latest stable — progress bars for inference loops
+pydub==0.25.1                # ✅ Latest available (stable/unmaintained) — audio slicing for VAD windows
+# wave                       # stdlib — no pip install needed
+# ----------------------------
+# CV Pipeline — Phase 2 + Steps 3.0–3.4
+# ----------------------------
+mediapipe==0.10.21           # ✅ Latest stable — Face Mesh, Holistic (pose + hands + face)
+                             #    Bundles opencv-contrib-python internally.
+                             #    ⚠ Do NOT install opencv-python or opencv-python-headless
+                             #      separately — causes numpy>=2 conflict with pinned 1.26.4
+# cv2                        # bundled by mediapipe — no separate install
+# ----------------------------
+# Output & Reporting
+# ----------------------------
+# json, os, subprocess, pathlib, re, collections — all stdlib, no pip install needed

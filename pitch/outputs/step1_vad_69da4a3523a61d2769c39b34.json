@@ -1,0 +1,77 @@
+{
+  "speech_segments": [
+    {
+      "start": 1.6,
+      "end": 6.3,
+      "duration": 4.7
+    },
+    {
+      "start": 6.8,
+      "end": 11.2,
+      "duration": 4.4
+    },
+    {
+      "start": 11.7,
+      "end": 14.1,
+      "duration": 2.4
+    },
+    {
+      "start": 14.4,
+      "end": 17.5,
+      "duration": 3.1
+    },
+    {
+      "start": 17.9,
+      "end": 21.5,
+      "duration": 3.6
+    },
+    {
+      "start": 21.8,
+      "end": 23.5,
+      "duration": 1.7
+    }
+  ],
+  "silence_segments": [
+    {
+      "start": 6.3,
+      "end": 6.8,
+      "duration": 0.5,
+      "type": "hesitation"
+    },
+    {
+      "start": 11.2,
+      "end": 11.7,
+      "duration": 0.5,
+      "type": "hesitation"
+    },
+    {
+      "start": 14.1,
+      "end": 14.4,
+      "duration": 0.3,
+      "type": "breath"
+    },
+    {
+      "start": 17.5,
+      "end": 17.9,
+      "duration": 0.4,
+      "type": "breath"
+    },
+    {
+      "start": 21.5,
+      "end": 21.8,
+      "duration": 0.3,
+      "type": "breath"
+    }
+  ],
+  "windows": [
+    {
+      "window_id": 0,
+      "start": 1.6,
+      "end": 23.5,
+      "duration": 21.9
+    }
+  ],
+  "total_speech_duration": 19.9,
+  "total_silence_duration": 4.04,
+  "total_audio_duration": 23.94
+}

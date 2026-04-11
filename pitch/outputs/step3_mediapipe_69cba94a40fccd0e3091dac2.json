@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "pipeline_stage": "mediapipe",
+  "video_path": "C:\\Users\\muham\\OneDrive\\Desktop\\pitch\\PitchDeck\\backend\\uploads\\videos\\50f80376e7a94c8abe01e9b588bc81a7_pitches.mp4",
+  "processing_fps": 3,
+  "total_frames_processed": 88,
+  "velocity_threshold": 0.232918,
+  "neutral_baseline": {
+    "calibration_method": "silence_segments",
+    "calibration_frame_count": 7,
+    "calibration_source_seconds": "6.30-6.80, 11.20-11.70, 14.10-14.40, 17.50-17.90, 21.50-21.80",
+    "calibration_source_segments": [
+      {
+        "start": 6.3,
+        "end": 6.8
+      },
+      {
+        "start": 11.2,
+        "end": 11.7
+      },
+      {
+        "start": 14.1,
+        "end": 14.4
+      },
+      {
+        "start": 17.5,
+        "end": 17.9
+      },
+      {
+        "start": 21.5,
+        "end": 21.8
+      }
+    ],
+    "au_ratios": {
+      "au12_lip_ratio": 0.352238,
+      "au6_cheek_dist": 0.178287,
+      "au4_brow_dist": 0.127066,
+      "au1_brow_angle": -25.2837,
+      "au15_corner_drop": 3.5e-05,
+      "au5_lid_dist": 0.838299,
+      "au7_lower_lid": 0.801364,
+      "au23_lip_aperture": 0.05543,
+      "au2_outer_brow": 0.069948,
+      "au26_jaw_dist": 0.11724
+    }
+  },
+  "windows": [
+    {
+      "window_id": 0,
+      "start_sec": 1.6,
+      "end_sec": 23.5,
+      "valid_frame_count": 88,
+      "confidence_flag": "ok",
+      "metrics": {
+        "facial": {
+          "dominant_expression": "neutral",
+          "au_scores": {
+            "au12_dev": 1.2984,
+            "au6_dev": 0.58,
+            "au4_dev": -20.0367,
+            "au1_dev": 16.9132,
+            "au15_dev": 0.2892,
+            "au5_dev": -28.6569,
+            "au7_dev": -28.4413,
+            "au23_dev": -36.0265,
+            "au2_dev": 39.7945,
+            "au26_dev": -27.523
+          },
+          "expression_confidence": 0.7955
+        },
+        "gesture": {
+          "gesture_rate": 0.8068,
+          "gesture_rate_category": "excessive",
+          "avg_horizontal_reach": 0.581685,
+          "peak_vertical_reach": false,
+          "hand_openness_ratio": 3.322829,
+          "wrist_velocity_left_mean": 0.456772,
+          "wrist_velocity_right_mean": 0.297667,
+          "wrist_velocity_peaks": [
+            {
+              "timestamp_sec": 18.9,
+              "velocity": 1.48327,
+              "hand": "left"
+            },
+            {
+              "timestamp_sec": 19.067,
+              "velocity": 1.17597,
+              "hand": "left"
+            },
+            {
+              "timestamp_sec": 19.9,
+              "velocity": 1.186977,
+              "hand": "left"
+            }
+          ]
+        },
+        "posture": {
+          "shoulder_alignment_mean": -3.479363,
+          "shoulder_stability_std": 1.016616,
+          "posture_type": "open",
+          "eye_contact_ratio": 1.0,
+          "max_gaze_aversion_sec": 0.0,
+          "head_pitch_mean": 7.676293,
+          "head_lateral_tilt_mean": -3.929316,
+          "forward_lean_detected": true
+        }
+      }
+    }
+  ]
+}

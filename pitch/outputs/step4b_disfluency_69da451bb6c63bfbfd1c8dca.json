@@ -1,0 +1,22 @@
+{
+  "disfluency_events": [
+    {
+      "type": "phrase_repetition",
+      "phrase": "no more",
+      "start": 14.84
+    },
+    {
+      "type": "phrase_repetition",
+      "phrase": "more than",
+      "start": 15.02
+    }
+  ],
+  "counts": {
+    "word_repetitions": 0,
+    "phrase_repetitions": 2,
+    "false_starts": 0,
+    "revisions": 0,
+    "restarts": 0
+  },
+  "total_events": 2
+}

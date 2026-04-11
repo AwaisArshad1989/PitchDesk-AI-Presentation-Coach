@@ -1,0 +1,35 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+# (We keep your specific 'env' folder if it contains project code, 
+# but usually virtual environments are named .venv)
+
+# Node modules
+node_modules/
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Backend uploads (optional: you might not want to upload user videos to GitHub)
+backend/uploads/videos/*
+backend/uploads/audio/*
+backend/uploads/thumbnails/*
+!backend/uploads/videos/.gitkeep
+!backend/uploads/audio/.gitkeep
+!backend/uploads/thumbnails/.gitkeep
+
+# Sensitive data
+*.log
+.vscode/
+.idea/

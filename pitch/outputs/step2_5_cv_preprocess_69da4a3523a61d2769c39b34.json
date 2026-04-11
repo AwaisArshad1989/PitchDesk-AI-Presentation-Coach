@@ -1,0 +1,16 @@
+{
+  "total_frames": 89,
+  "processed_count": 89,
+  "blurry_count": 0,
+  "blurry_paths": [],
+  "dark_frames_count": 0,
+  "overexposed_frames_count": 0,
+  "clahe_applied_count": 0,
+  "clahe_skipped_count": 89,
+  "original_resolution": "1080x1920",
+  "target_resolution": "360x640",
+  "aspect_ratio_preserved": true,
+  "blur_threshold": 30.0,
+  "brightness_threshold_low": 30,
+  "brightness_threshold_high": 240
+}

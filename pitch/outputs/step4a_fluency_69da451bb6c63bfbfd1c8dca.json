@@ -1,0 +1,51 @@
+{
+  "filler_analysis": {
+    "hesitation_sounds": {
+      "count": 0,
+      "rate_per_minute": 0.0,
+      "occurrences": []
+    },
+    "stalling_phrases": {
+      "count": 1,
+      "rate_per_minute": 3.02,
+      "occurrences": [
+        {
+          "word": "you know",
+          "timestamp": 1.24
+        }
+      ]
+    },
+    "emphasis_fillers": {
+      "count": 0,
+      "rate_per_minute": 0.0,
+      "occurrences": []
+    },
+    "agreement_fillers": {
+      "count": 0,
+      "rate_per_minute": 0.0,
+      "occurrences": []
+    },
+    "verbal_ticks": {
+      "count": 0,
+      "rate_per_minute": 0.0,
+      "occurrences": []
+    }
+  },
+  "total_fillers": 1,
+  "total_filler_rate_per_minute": 3.02,
+  "wpm_analysis": {
+    "wpm": 232.2,
+    "category": "too_fast",
+    "word_count": 77,
+    "speech_duration_seconds": 19.9
+  },
+  "pause_analysis": {
+    "counts": {
+      "breath": 3,
+      "hesitation": 2,
+      "long_pause": 0,
+      "freeze": 0
+    },
+    "critical_issues": []
+  }
+}
